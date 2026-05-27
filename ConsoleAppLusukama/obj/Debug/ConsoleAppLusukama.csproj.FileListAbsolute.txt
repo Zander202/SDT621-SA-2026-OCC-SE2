@@ -1,0 +1,8 @@
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\bin\Debug\ConsoleAppLusukama.exe.config
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\bin\Debug\ConsoleAppLusukama.exe
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\bin\Debug\ConsoleAppLusukama.pdb
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\obj\Debug\ConsoleAppLusukama.csproj.AssemblyReference.cache
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\obj\Debug\ConsoleAppLusukama.csproj.CoreCompileInputs.cache
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\obj\Debug\ConsoleAppLusukama.exe
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\obj\Debug\ConsoleAppLusukama.pdb
+C:\Users\dzand\OneDrive\Desktop\SDT 621\ConsoleAppLusukama\obj\Debug\ConsoleAppLusukama.exe.config

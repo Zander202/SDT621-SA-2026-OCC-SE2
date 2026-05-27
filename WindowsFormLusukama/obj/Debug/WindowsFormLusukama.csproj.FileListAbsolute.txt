@@ -1,0 +1,11 @@
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\bin\Debug\WindowsFormLusukama.exe.config
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\bin\Debug\WindowsFormLusukama.exe
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\bin\Debug\WindowsFormLusukama.pdb
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.csproj.AssemblyReference.cache
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.Form1.resources
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.Properties.Resources.resources
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.csproj.GenerateResource.cache
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.csproj.CoreCompileInputs.cache
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.exe
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.pdb
+C:\Users\dzand\OneDrive\Desktop\SDT 621\WindowsFormLusukama\obj\Debug\WindowsFormLusukama.exe.config
